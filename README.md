@@ -6,6 +6,12 @@
   <sub>Windows 10 / 11 · بدون تنصيب · No installation</sub>
 </p>
 
+<p align="center">
+  <img src="docs/demo-en-to-ar.gif" alt="KeyFix: hgsghl ugd;l → السلام عليكم" width="600">
+  <br><br>
+  <img src="docs/demo-ar-to-en.gif" alt="KeyFix: اثممخ → hello" width="600">
+</p>
+
 <div dir="rtl">
 
 ## التحميل
