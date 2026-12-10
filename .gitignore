@@ -28,3 +28,6 @@ desktop.ini
 
 # نسخة من README تنحط بالملف المضغوط بس
 release/README.md
+
+# سكربت يسوي صور GIF مال README - تحتاجه بس إذا تريد تعيد الصور
+tools/
