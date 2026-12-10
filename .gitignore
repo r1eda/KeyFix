@@ -1,0 +1,30 @@
+# ملفات البناء (PyInstaller) - تنعاد تتسوى بأمر البناء
+build/
+dist/
+*.spec
+
+# النسخة الجاهزة: نخلي release/KeyFix.exe بالمشروع حتى أي واحد يحمله ويشغله.
+# الملف المضغوط (zip) ما نحتاجه بالمشروع، لأن نفس البرنامج موجود بالـ exe.
+release/*.zip
+
+# ملفات Python المؤقتة
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# سجلات وملفات مؤقتة
+*.log
+*.tmp
+icon_preview.png
+
+# ملفات النظام والمحررات
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+.claude/
+
+# نسخة من README تنحط بالملف المضغوط بس
+release/README.md
