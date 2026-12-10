@@ -90,3 +90,4 @@ pyinstaller --onefile --windowed --name KeyFix --icon icon.ico --add-data "icon.
 
 ## Credits
 Word lists derived from [FrequencyWords](https://github.com/hermitdave/FrequencyWords) by Hermit Dave (content licensed CC BY-SA 4.0).
+"# KeyFix" 
